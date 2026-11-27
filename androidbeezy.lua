@@ -1,6 +1,6 @@
 -- ================================================================
 --  Realistic Beezy  |  Ninja Legends  |  v3  |  Black & Red
---  Beautiful full-rebuild, smooth drag, bloody loading screen
+--  SMOOTH AND CLEAN
 -- ================================================================
 
 local Players          = game:GetService("Players")
