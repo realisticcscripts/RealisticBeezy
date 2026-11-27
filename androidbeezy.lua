@@ -1,6 +1,6 @@
 -- ================================================================
 --  Realistic Beezy  |  Ninja Legends  |  v4  |  Polished Black & Crimson
---  Refined interface, responsive layout, and all-element mastery
+--  Refined interface
 -- ================================================================
 
 local Players          = game:GetService("Players")
