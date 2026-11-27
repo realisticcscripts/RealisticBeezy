@@ -1,5 +1,5 @@
 -- // Realistic Beezy | Ninja Legends Script
--- // Made for Ninja Legends on Roblox
+-- // for Ninja Legends roblox
 -- // All features included
 
 local Players = game:GetService("Players")
