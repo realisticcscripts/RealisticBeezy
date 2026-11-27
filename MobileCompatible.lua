@@ -1,5 +1,5 @@
 -- // Realistic Beezy | Ninja Legends
--- // Custom ImGui-Style UI | Black & Red | Draggable
+-- // IMGUI THEME
 
 local Players         = game:GetService("Players")
 local RunService      = game:GetService("RunService")
